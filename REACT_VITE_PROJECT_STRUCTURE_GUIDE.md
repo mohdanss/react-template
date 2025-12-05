@@ -501,8 +501,14 @@ export default [
   "endOfLine": "lf"
 }
 ```
+### 7. `.prettierignore`
 
-### 7. `postcss.config.js`
+```
+node_modules/ 
+build/ 
+```
+
+### 8. `postcss.config.js`
 
 ```javascript
 export default {
@@ -513,7 +519,7 @@ export default {
 };
 ```
 
-### 8. `jest.config.js`
+### 9. `jest.config.js`
 
 ```javascript
 export default {
@@ -543,7 +549,7 @@ export default {
 };
 ```
 
-### 9. `jest.setup.js`
+### 10. `jest.setup.js`
 
 ```javascript
 import { TextDecoder, TextEncoder } from 'util';
@@ -554,7 +560,7 @@ global.TextEncoder = TextEncoder;
 global.TextDecoder = TextDecoder;
 ```
 
-### 10. `index.html`
+### 11. `index.html`
 
 ```html
 <!doctype html>
