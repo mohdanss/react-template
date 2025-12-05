@@ -185,6 +185,7 @@ project-root/
 │
 ├── .env.example                # Environment variables template
 ├── .gitignore                  # Git ignore rules
+├── .prettierignore             # Prettier ignore rules
 ├── .prettierrc                 # Prettier configuration
 ├── eslint.config.js            # ESLint configuration (flat config)
 ├── index.html                  # HTML entry point
@@ -554,7 +555,42 @@ global.TextEncoder = TextEncoder;
 global.TextDecoder = TextDecoder;
 ```
 
-### 10. `index.html`
+### 10. `.gitignore`
+
+  ```
+  logs
+  *.log
+  npm-debug.log*
+  yarn-debug.log*
+  yarn-error.log*
+  pnpm-debug.log*
+  lerna-debug.log*
+
+  node_modules
+  dist
+  dist-ssr
+  *.local
+
+  *.tsbuildinfo
+
+  .env
+  .env.*.local
+  .env.local
+
+  coverage/
+
+  .vite/
+  .cache/
+  .parcel-cache/
+
+  build/
+  out/
+
+  .vscode/settings.json
+
+  ```
+
+### 11. `index.html`
 
 ```html
 <!doctype html>
